@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-27T12:01:31.519Z",
+  "generatedAt": "2026-12-08T14:12:51.425Z",
   "sources": {
     "kagi-community": {
       "sourceId": "kagi-community",
       "path": "datasets/kagi-community.json",
       "sourceUrl": "https://raw.githubusercontent.com/kagisearch/bangs/main/data/bangs.json",
-      "fetchedAt": "2026-11-09T11:20:45.074Z",
-      "hash": "dd45ff36",
-      "entryCount": 10910
+      "fetchedAt": "2026-12-08T14:12:51.425Z",
+      "hash": "a542a21d",
+      "entryCount": 10883
     },
     "kagi-internal": {
       "sourceId": "kagi-internal",
