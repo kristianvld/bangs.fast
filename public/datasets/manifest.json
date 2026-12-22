@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:23:12.144Z",
+  "generatedAt": "2026-12-22T10:01:27.096Z",
   "sources": {
     "kagi-community": {
       "sourceId": "kagi-community",
@@ -21,9 +21,9 @@
       "sourceId": "duckduckgo",
       "path": "datasets/duckduckgo.json",
       "sourceUrl": "https://duckduckgo.com/bang.js",
-      "fetchedAt": "2026-12-19T09:02:38.397Z",
-      "hash": "6f5870fe",
-      "entryCount": 12519
+      "fetchedAt": "2026-12-22T10:01:27.096Z",
+      "hash": "6f37b32b",
+      "entryCount": 12549
     }
   }
 }
